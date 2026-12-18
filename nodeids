@@ -1,0 +1,6 @@
+[
+  "test_app.py::test_donor_can_create_donation",
+  "test_app.py::test_ngo_can_claim_and_complete",
+  "test_app.py::test_public_api_lists_donations",
+  "test_app.py::test_unauthenticated_donor_api_create_is_rejected"
+]
